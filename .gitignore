@@ -1,0 +1,12 @@
+"printf
+%s\n
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+data/
+outputs/
+*.parquet
+*.csv
